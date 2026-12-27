@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:48:09.745Z",
+ "updated": "2026-12-27T10:20:44.314Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -656,7 +656,7 @@
      "size": 2344926
     }
    ],
-   "count": 6
+   "count": 7
   },
   {
    "id": "control-center",
@@ -2055,7 +2055,7 @@
      "size": 3093092
     }
    ],
-   "count": 6
+   "count": 7
   },
   {
    "id": "party-quiz",
@@ -2334,7 +2334,7 @@
      "size": 2534317
     }
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "couch-kart",
@@ -2551,6 +2551,34 @@
     }
    ],
    "count": 3
+  },
+  {
+   "id": "drivedeck",
+   "repo": "drivedeck",
+   "name": "DriveDeck",
+   "category": "tools",
+   "accent": "#2fa8ff",
+   "en": "Turns a PC into a car screen for Android Auto and CarPlay, with your own phone.",
+   "lt": "Paverčia kompiuterį automobilio ekranu: „Android Auto“ ir „CarPlay“ su tavo telefonu.",
+   "ru": "Превращает компьютер в экран автомобиля: Android Auto и CarPlay с твоим телефоном.",
+   "tile": [
+    "#ffd84a",
+    "#0d2347",
+    "#2fa8ff"
+   ],
+   "slug": "drivedeck",
+   "shots": [
+    [
+     "shots/drivedeck/1.webp",
+     1280,
+     720
+    ]
+   ],
+   "version": "",
+   "date": "",
+   "release": "https://github.com/Vakajank-cy/drivedeck/releases",
+   "source": "https://github.com/Vakajank-cy/drivedeck",
+   "downloads": []
   }
  ]
 }
