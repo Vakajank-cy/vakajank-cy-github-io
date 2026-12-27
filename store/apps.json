@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:20:44.314Z",
+ "updated": "2026-12-27T10:45:50.855Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -1902,7 +1902,7 @@
      "size": 51802
     }
    ],
-   "count": 10
+   "count": 13
   },
   {
    "id": "servisas",
@@ -2192,7 +2192,7 @@
      "size": 35454
     }
    ],
-   "count": 3
+   "count": 4
   },
   {
    "id": "beat-maker",
@@ -2574,11 +2574,20 @@
      720
     ]
    ],
-   "version": "",
-   "date": "",
-   "release": "https://github.com/Vakajank-cy/drivedeck/releases",
+   "version": "1.1.0",
+   "date": "2026-12-27",
+   "release": "https://github.com/Vakajank-cy/drivedeck/releases/tag/v1.1.0",
    "source": "https://github.com/Vakajank-cy/drivedeck",
-   "downloads": []
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "Installer",
+     "name": "DriveDeck-Setup-1.1.0.exe",
+     "url": "https://github.com/Vakajank-cy/drivedeck/releases/download/v1.1.0/DriveDeck-Setup-1.1.0.exe",
+     "size": 182005720
+    }
+   ],
+   "count": 0
   }
  ]
 }
