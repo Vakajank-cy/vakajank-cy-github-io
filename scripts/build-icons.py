@@ -54,6 +54,7 @@ ICONS = {
     'veil': ('#36dcc6', '#0b2352', '#3f7dff', cut(f('M50 18l28 9.500v22c0 17-12 28-28 34-16-6-28-17-28-34v-22z', 'stroke="#fff" stroke-width="4" stroke-linejoin="round"'), k('M37.500 38L50 64.500 62.500 38', 9))),
     'islet': ('#ffbd3f', '#2c1206', '#ff6b12', '<rect x="21" y="23" width="58" height="54" rx="14" fill="none" stroke="#fff" stroke-width="8.500"/><rect x="35" y="33" width="30" height="12.500" rx="6.250" fill="#fff"/>' + s('M41 57V63M50 54V66M59 57V63', 5.500)),
     'amber': ('#ffcf52', '#5c1c06', '#ff8420', s('M25 76L50 25 75 76', 10.500) + f('M50 47c6 7.600 9 12 9 16.500a9 9 0 0 1-18 0C41 59 44 54.600 50 47z')),
+    'drivedeck': ('#ffd84a', '#0d2347', '#2fa8ff', ring(50, 50, 29, 9) + c(50, 52, 8.5) + s('M22 47Q50 39 78 47', 7.5, 'butt') + s('M50 58V78', 8, 'butt')),
     'keeper': ('#2fe0ae', '#062d42', '#2384ee', s('M68 30A27 27 0 1 0 77 51', 9.500, 'butt') + f('M60 38.500L79 40 78.500 20z', 'stroke="#fff" stroke-width="2.500" stroke-linejoin="round"') + s('M50 38V59M41.500 52L50 60.500l8.500-8.500', 7)),
     'control-center': ('#8b97ff', '#17153f', '#24c8ff', s('M31 72.500A28 28 0 1 1 69 72.500', 10, 'round') + s('M50 53L62 39', 8) + c(50, 53, 7.500)),
     'pigiau': ('#5dea94', '#06402f', '#b9e62f', cut(f('M47 20H74a6 6 0 0 1 6 6V53L53.500 79.500a6 6 0 0 1-8.500 0L20.500 55a6 6 0 0 1 0-8.500z', 'stroke="#fff" stroke-width="2" stroke-linejoin="round"'), c(67.5, 32.5, 5, '#000') + k('M46 39V60M37 51.500L46 60.500 55 51.500', 7))),

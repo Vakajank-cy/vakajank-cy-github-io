@@ -373,6 +373,9 @@ LT.update({
     'Bike maps like Waze: bike routes, voice navigation and reports from other riders.': 'Dviračių žemėlapiai kaip Waze: dviračių maršrutai, balsu navigacija ir kitų dviratininkų pranešimai.',
     'Phone health check: battery wear, storage, usage and hardware tests.': 'Telefono sveikatos patikra: baterijos nusidėvėjimas, atmintis, naudojimas ir aparatūros testai.',
     'Computer optimizer and repair: cleans junk, speeds up and fixes my apps without reinstalling.': 'Kompiuterio optimizatorius ir taisymas: išvalo šiukšles, pagreitina ir pataiso mano programas be perinstaliavimo.',
+    'Turns a Windows PC into a car screen. An Android phone connects over Wi-Fi or USB and shows Android Auto; an iPhone needs a Carlinkit adapter for CarPlay. I made it to try both at home, starting from the open-source LIVI project.':
+        'Paverčia „Windows“ kompiuterį automobilio ekranu. „Android“ telefonas jungiasi per Wi-Fi arba USB ir rodo „Android Auto“, o „iPhone“ dar reikia „Carlinkit“ adapterio, kad matytum „CarPlay“. Sukūriau, kad abu galėčiau išbandyti namuose. Pagrindas – atviro kodo projektas LIVI.',
+    'Based on LIVI': 'LIVI pagrindu',
     'Archive app like 7-Zip: opens ZIP, 7Z, RAR and TAR, makes ZIP with a password.': 'Archyvų programa kaip 7-Zip: atidaro ZIP, 7Z, RAR ir TAR, kuria ZIP su slaptažodžiu.',
 })
 RU.update({
@@ -380,6 +383,9 @@ RU.update({
     'Bike maps like Waze: bike routes, voice navigation and reports from other riders.': 'Велокарты как Waze: веломаршруты, голосовая навигация и сообщения других велосипедистов.',
     'Phone health check: battery wear, storage, usage and hardware tests.': 'Проверка здоровья телефона: износ батареи, память, использование и тесты железа.',
     'Computer optimizer and repair: cleans junk, speeds up and fixes my apps without reinstalling.': 'Оптимизатор и ремонт компьютера: чистит мусор, ускоряет и чинит мои программы без переустановки.',
+    'Turns a Windows PC into a car screen. An Android phone connects over Wi-Fi or USB and shows Android Auto; an iPhone needs a Carlinkit adapter for CarPlay. I made it to try both at home, starting from the open-source LIVI project.':
+        'Превращает компьютер с Windows в экран автомобиля. Телефон Android подключается по Wi-Fi или USB и показывает Android Auto, а iPhone для CarPlay нужен адаптер Carlinkit. Я сделал это, чтобы попробовать оба дома. Основа — открытый проект LIVI.',
+    'Based on LIVI': 'На основе LIVI',
     'Archive app like 7-Zip: opens ZIP, 7Z, RAR and TAR, makes ZIP with a password.': 'Архиватор как 7-Zip: открывает ZIP, 7Z, RAR и TAR, создаёт ZIP с паролем.',
 })
 

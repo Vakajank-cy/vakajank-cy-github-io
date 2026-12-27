@@ -1305,6 +1305,25 @@
 ]
 ]
 },
+"drivedeck": {
+"1.1.0": [
+[
+"New installer in English, Lithuanian and Russian.",
+"Nauja diegimo programa lietuvių, anglų ir rusų kalbomis.",
+"Новый установщик на английском, литовском и русском."
+],
+[
+"Android Auto over Wi-Fi or a USB cable, without an adapter.",
+"„Android Auto“ per Wi-Fi arba USB laidą, be adapterio.",
+"Android Auto по Wi-Fi или USB-кабелю, без адаптера."
+],
+[
+"CarPlay with a Carlinkit adapter.",
+"„CarPlay“ su „Carlinkit“ adapteriu.",
+"CarPlay с адаптером Carlinkit."
+]
+]
+},
 "pakas": {
 "1.1.0": [
 [

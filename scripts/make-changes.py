@@ -67,6 +67,7 @@ A = {
  'draw-and-guess': {'1.0.0': ['first']},
  'family-chat': {'1.0.0': ['first']},
  'startup-lab': {'1.0.0': ['first']},
+ 'drivedeck': {'1.1.0': [("New installer in English, Lithuanian and Russian.", "Nauja diegimo programa lietuvių, anglų ir rusų kalbomis.", "Новый установщик на английском, литовском и русском."), ("Android Auto over Wi-Fi or a USB cable, without an adapter.", "„Android Auto“ per Wi-Fi arba USB laidą, be adapterio.", "Android Auto по Wi-Fi или USB-кабелю, без адаптера."), ("CarPlay with a Carlinkit adapter.", "„CarPlay“ su „Carlinkit“ adapteriu.", "CarPlay с адаптером Carlinkit.")]},
  'pakas': {'1.1.0': new('Zipbox', 'Pakas'), '1.0.0': [("First version: opens ZIP, 7Z, RAR and TAR, makes ZIP and TAR.", "Pirmoji versija: atidaro ZIP, 7Z, RAR ir TAR, kuria ZIP ir TAR.", "Первая версия: открывает ZIP, 7Z, RAR и TAR, создаёт ZIP и TAR.")]},
 }
 out = {a: {v: [list(C[x] if isinstance(x, str) else x) for x in l] for v, l in d.items()} for a, d in A.items()}
