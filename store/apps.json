@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:22:42.032Z",
+ "updated": "2026-12-28T06:38:52.507Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -64,7 +64,7 @@
      "size": 16898552
     }
    ],
-   "count": 5
+   "count": 6
   },
   {
    "id": "nova-studio",
@@ -176,7 +176,7 @@
      "size": 4928308
     }
    ],
-   "count": 17
+   "count": 18
   },
   {
    "id": "prism",
@@ -330,7 +330,7 @@
      "size": 12069265
     }
    ],
-   "count": 17
+   "count": 18
   },
   {
    "id": "bridge",
@@ -815,7 +815,7 @@
      "size": 99060
     }
    ],
-   "count": 18
+   "count": 19
   },
   {
    "id": "recall",
@@ -901,7 +901,7 @@
      "size": 77444
     }
    ],
-   "count": 19
+   "count": 20
   },
   {
    "id": "room-404",
@@ -989,7 +989,7 @@
      "size": 1205960
     }
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "europos-keliai",
@@ -1068,7 +1068,7 @@
      "size": 25227305
     }
    ],
-   "count": 20
+   "count": 21
   },
   {
    "id": "drasiai",
@@ -1160,7 +1160,7 @@
      "size": 54080
     }
    ],
-   "count": 13
+   "count": 14
   },
   {
    "id": "10fm",
@@ -1241,7 +1241,7 @@
      "size": 1612995
     }
    ],
-   "count": 0
+   "count": 1
   },
   {
    "id": "10-app",
@@ -1429,7 +1429,7 @@
      "size": 27005
     }
    ],
-   "count": 16
+   "count": 17
   },
   {
    "id": "wave",
@@ -1524,7 +1524,7 @@
      "size": 17185
     }
    ],
-   "count": 14
+   "count": 15
   },
   {
    "id": "depeche-mode-radio",
@@ -1723,7 +1723,7 @@
      "size": 255908
     }
    ],
-   "count": 16
+   "count": 17
   },
   {
    "id": "mynk",
@@ -1902,7 +1902,7 @@
      "size": 51802
     }
    ],
-   "count": 15
+   "count": 16
   },
   {
    "id": "servisas",
