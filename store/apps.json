@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:25:25.038Z",
+ "updated": "2026-12-31T16:26:52.869Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -176,7 +176,7 @@
      "size": 4928308
     }
    ],
-   "count": 33
+   "count": 38
   },
   {
    "id": "prism",
@@ -256,7 +256,7 @@
      "size": 1360605
     }
    ],
-   "count": 11
+   "count": 13
   },
   {
    "id": "frameline",
@@ -330,7 +330,7 @@
      "size": 12069265
     }
    ],
-   "count": 39
+   "count": 43
   },
   {
    "id": "bridge",
@@ -484,7 +484,7 @@
      "size": 1646667
     }
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "islet",
@@ -584,7 +584,7 @@
      "size": 3491982
     }
    ],
-   "count": 1
+   "count": 2
   },
   {
    "id": "keeper",
@@ -815,7 +815,7 @@
      "size": 99060
     }
    ],
-   "count": 34
+   "count": 40
   },
   {
    "id": "recall",
@@ -901,7 +901,7 @@
      "size": 77444
     }
    ],
-   "count": 35
+   "count": 40
   },
   {
    "id": "room-404",
@@ -989,7 +989,7 @@
      "size": 1205960
     }
    ],
-   "count": 24
+   "count": 30
   },
   {
    "id": "europos-keliai",
@@ -1068,7 +1068,7 @@
      "size": 25227305
     }
    ],
-   "count": 36
+   "count": 41
   },
   {
    "id": "drasiai",
@@ -1160,7 +1160,7 @@
      "size": 54080
     }
    ],
-   "count": 29
+   "count": 34
   },
   {
    "id": "10fm",
@@ -1241,7 +1241,7 @@
      "size": 1612995
     }
    ],
-   "count": 5
+   "count": 7
   },
   {
    "id": "10-app",
@@ -1334,7 +1334,7 @@
      "size": 657567
     }
    ],
-   "count": 4
+   "count": 7
   },
   {
    "id": "lithuaniatv",
@@ -1429,7 +1429,7 @@
      "size": 27005
     }
    ],
-   "count": 32
+   "count": 38
   },
   {
    "id": "wave",
@@ -1524,7 +1524,7 @@
      "size": 17185
     }
    ],
-   "count": 30
+   "count": 36
   },
   {
    "id": "depeche-mode-radio",
@@ -1618,7 +1618,7 @@
      "size": 218592
     }
    ],
-   "count": 11
+   "count": 14
   },
   {
    "id": "kibimas",
@@ -1723,7 +1723,7 @@
      "size": 255908
     }
    ],
-   "count": 32
+   "count": 37
   },
   {
    "id": "mynk",
@@ -1834,7 +1834,7 @@
      "size": 218176
     }
    ],
-   "count": 13
+   "count": 16
   },
   {
    "id": "pulsas",
@@ -1902,7 +1902,7 @@
      "size": 51802
     }
    ],
-   "count": 31
+   "count": 36
   },
   {
    "id": "servisas",
@@ -2334,7 +2334,7 @@
      "size": 2534317
     }
    ],
-   "count": 13
+   "count": 14
   },
   {
    "id": "couch-kart",
