@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:26:52.869Z",
+ "updated": "2027-01-01T01:25:26.555Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -176,7 +176,7 @@
      "size": 4928308
     }
    ],
-   "count": 38
+   "count": 39
   },
   {
    "id": "prism",
@@ -256,7 +256,7 @@
      "size": 1360605
     }
    ],
-   "count": 13
+   "count": 14
   },
   {
    "id": "frameline",
@@ -330,7 +330,7 @@
      "size": 12069265
     }
    ],
-   "count": 43
+   "count": 44
   },
   {
    "id": "bridge",
@@ -815,7 +815,7 @@
      "size": 99060
     }
    ],
-   "count": 40
+   "count": 41
   },
   {
    "id": "recall",
@@ -901,7 +901,7 @@
      "size": 77444
     }
    ],
-   "count": 40
+   "count": 41
   },
   {
    "id": "room-404",
@@ -989,7 +989,7 @@
      "size": 1205960
     }
    ],
-   "count": 30
+   "count": 31
   },
   {
    "id": "europos-keliai",
@@ -1068,7 +1068,7 @@
      "size": 25227305
     }
    ],
-   "count": 41
+   "count": 42
   },
   {
    "id": "drasiai",
@@ -1160,7 +1160,7 @@
      "size": 54080
     }
    ],
-   "count": 34
+   "count": 35
   },
   {
    "id": "10fm",
@@ -1241,7 +1241,7 @@
      "size": 1612995
     }
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "10-app",
@@ -1334,7 +1334,7 @@
      "size": 657567
     }
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "lithuaniatv",
@@ -1429,7 +1429,7 @@
      "size": 27005
     }
    ],
-   "count": 38
+   "count": 39
   },
   {
    "id": "wave",
@@ -1524,7 +1524,7 @@
      "size": 17185
     }
    ],
-   "count": 36
+   "count": 37
   },
   {
    "id": "depeche-mode-radio",
@@ -1618,7 +1618,7 @@
      "size": 218592
     }
    ],
-   "count": 14
+   "count": 15
   },
   {
    "id": "kibimas",
@@ -1723,7 +1723,7 @@
      "size": 255908
     }
    ],
-   "count": 37
+   "count": 38
   },
   {
    "id": "mynk",
@@ -1834,7 +1834,7 @@
      "size": 218176
     }
    ],
-   "count": 16
+   "count": 17
   },
   {
    "id": "pulsas",
@@ -1902,7 +1902,7 @@
      "size": 51802
     }
    ],
-   "count": 36
+   "count": 37
   },
   {
    "id": "servisas",
